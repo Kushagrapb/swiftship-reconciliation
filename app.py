@@ -104,7 +104,7 @@ bootstrap_database()
 st.sidebar.title("SwiftShip Controls")
 st.sidebar.caption(f"Reference clock: `{REFERENCE_TIME_ISO[:16]}Z`")
 
-if st.sidebar.button("Simulate Dirty Feed", use_container_width=True, type="primary"):
+if st.sidebar.button("Simulate Dirty Feed", width="stretch", type="primary"):
     summary = simulate_dirty_feed(DB_PATH)
     reconcile_all(DB_PATH)
     st.sidebar.success(
@@ -115,7 +115,7 @@ if st.sidebar.button("Simulate Dirty Feed", use_container_width=True, type="prim
         f"- Quarantined: **{summary['quarantined']}**"
     )
 
-if st.sidebar.button("Re-run Safe Ingestion (Idempotency Test)", use_container_width=True):
+if st.sidebar.button("Re-run Safe Ingestion (Idempotency Test)", width="stretch"):
     stats = ingest_all(DATA_DIR, DB_PATH)
     reconcile_all(DB_PATH)
     dupes = stats["ERP"]["duplicate"] + stats["Tracking"]["duplicate"] + stats["Billing"]["duplicate"]
@@ -126,7 +126,7 @@ if st.sidebar.button("Re-run Safe Ingestion (Idempotency Test)", use_container_w
         f"- Duplicates skipped: **{dupes}**"
     )
 
-if st.sidebar.button("Reset Demo Data", use_container_width=True):
+if st.sidebar.button("Reset Demo Data", width="stretch"):
     reset_demo_database()
     st.sidebar.warning("Demo database reset to initial seed state.")
     st.rerun()
@@ -240,7 +240,7 @@ with tab_exc:
         ]
         st.dataframe(
             df_exc.style.format({"dollar_impact": "${:,.2f}"}),
-            use_container_width=True,
+            width="stretch",
             hide_index=True,
         )
 
@@ -286,7 +286,7 @@ with tab_exc:
         with s_trk:
             st.markdown("#### Tracking Events (sorted by time)")
             if trk_recs:
-                st.dataframe(pd.DataFrame([dict(r) for r in trk_recs]), use_container_width=True, hide_index=True)
+                st.dataframe(pd.DataFrame([dict(r) for r in trk_recs]), width="stretch", hide_index=True)
             else:
                 st.warning("No tracking events recorded.")
 
@@ -296,7 +296,7 @@ with tab_exc:
                 df_inv = pd.DataFrame([dict(r) for r in inv_recs])
                 st.dataframe(
                     df_inv.style.format({"amount_usd": "${:,.2f}"}),
-                    use_container_width=True,
+                    width="stretch",
                     hide_index=True,
                 )
             else:
@@ -306,15 +306,15 @@ with tab_exc:
         st.markdown("#### Ops Decision (saved to Audit Log)")
         note = st.text_input("Optional note for this decision:", key=f"note_{chosen['exception_id']}")
         b1, b2, b3 = st.columns(3)
-        if b1.button("Approve Dispute", key=f"disp_{chosen['exception_id']}", use_container_width=True):
+        if b1.button("Approve Dispute", key=f"disp_{chosen['exception_id']}", width="stretch"):
             save_audit_action(chosen["exception_id"], chosen["order_id"], "Approve Dispute", note)
             st.success("Dispute approved and saved to audit log.")
             st.rerun()
-        if b2.button("Mark Resolved", key=f"res_{chosen['exception_id']}", use_container_width=True):
+        if b2.button("Mark Resolved", key=f"res_{chosen['exception_id']}", width="stretch"):
             save_audit_action(chosen["exception_id"], chosen["order_id"], "Mark Resolved", note)
             st.success("Exception marked resolved and saved to audit log.")
             st.rerun()
-        if b3.button("Escalate", key=f"esc_{chosen['exception_id']}", use_container_width=True):
+        if b3.button("Escalate", key=f"esc_{chosen['exception_id']}", width="stretch"):
             save_audit_action(chosen["exception_id"], chosen["order_id"], "Escalate", note)
             st.warning("Exception escalated and saved to audit log.")
             st.rerun()
@@ -391,7 +391,7 @@ with tab_quarantine:
     if not q_rows:
         st.success("Quarantine queue is empty!")
     else:
-        st.dataframe(pd.DataFrame(q_rows), use_container_width=True, hide_index=True)
+        st.dataframe(pd.DataFrame(q_rows), width="stretch", hide_index=True)
 
         open_q = [q for q in q_rows if q["status"] == "Open"]
         if open_q:
@@ -445,7 +445,7 @@ with tab_audit:
     conn.close()
 
     if audit_rows:
-        st.dataframe(pd.DataFrame(audit_rows), use_container_width=True, hide_index=True)
+        st.dataframe(pd.DataFrame(audit_rows), width="stretch", hide_index=True)
     else:
         st.info("No ops decisions recorded yet. Go to Tab 1 and click Approve Dispute / Mark Resolved / Escalate.")
 
