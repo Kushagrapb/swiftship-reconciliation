@@ -4,7 +4,7 @@ A simple, transparent Python + SQLite + Streamlit solution for the **AntBox Forw
 
 It connects three messy logistics systems (**ERP order export**, **carrier tracking webhooks**, and **billing invoices**), calculates every dollar at risk in deterministic Python code, generates grounded customer/carrier emails, and gives the VP of Operations a live dashboard to act on.
 
-> **Live Demo:** `<ADD-YOUR-STREAMLIT-CLOUD-LINK-HERE>` *(opens without login, no API key needed)*
+> **Live Demo:** https://swiftship-kushagra.streamlit.app/ *(opens without login, no API key needed)*
 
 ---
 
