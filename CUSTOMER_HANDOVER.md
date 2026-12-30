@@ -1,14 +1,14 @@
 # SwiftShip Logistics — Operations Handover Pack
 
-**Prepared for:** VP of Operations, SwiftShip Logistics  
-**Period Reviewed:** December 2026 (snapshot as of December 28, 2026)  
+**Delivered to:** VP of Operations, SwiftShip Logistics  
+**Period Reviewed:** December 2026 (snapshot as of 28 December 2026)  
 **Scope:** ERP Orders, Carrier Tracking Updates, and Billing Invoices  
 
 ---
 
 ## 1. Where the Money Is Going (Diagnosis)
 
-Right now, SwiftShip's three systems do not check each other before money leaves the building. When we connected and matched all 60 orders, 226 tracking updates, and 64 invoices, we found **$19,750.22 at risk** across **39 issues** (close to your earlier estimate of $18,000 a month).
+At this time, SwiftShip's three systems have no cross-checking before invoices are paid. After connecting and matching all 60 orders, 226 tracking updates, and 64 invoices, we found **$19,750.22 at risk** across **39 issues** (close to your previous estimate of $18,000 per month).
 
 | Problem Category | Count | Dollar Impact | Share of Total |
 | :--- | ---: | ---: | ---: |
@@ -18,52 +18,52 @@ Right now, SwiftShip's three systems do not check each other before money leaves
 | **Unmatched / Conflicting Records** (unknown orders or wrong status) | 7 | **$1,275.40** | 6.5% |
 | **Total** | **39** | **$19,750.22** | **100%** |
 
-**One carrier drives more than half the loss:**
+One carrier accounts for over 50% of the loss:
 - **ApexFreight:** **$11,496.56** (58.2% of all exposure — including **$7,084.00** in billing disputes across 9 invoices).
 - **BlueLine:** **$6,794.37** (34.4%).
 - **RapidHaul:** **$1,459.29** (7.4%).
 - **MetroExpress:** **$0.00** (clean baseline).
 
 **Your 3 highest-value fixes (93.5% of total exposure — $18,474.82):**
-1. **Check every invoice against the agreed rate card and block duplicates** *(start with ApexFreight)* — **$8,657.86/month opportunity**.
-2. **Send early warning alerts for late deliveries and shift at-risk Enterprise lanes** — **$6,816.79/month opportunity**.
-3. **Review a daily 48-hour stalled shipment list** before delays turn into SLA credits — **$3,000.17/month opportunity**.
+1. Review all invoices for correct rates on the rate card and duplicate invoice blocking (starting with ApexFreight) — **$8,657.86/month opportunity**.
+2. Early warning alerts for late deliveries and shift at-risk Enterprise lanes — **$6,816.79/month opportunity**.
+3. Before delays become SLA credits, review a daily 48-hour stalled shipment list — **$3,000.17/month opportunity**.
 
-*Realistic 30-day savings expectation:* Even recovering 70%–80% of billing disputes and cutting repeat delays in half puts roughly **$10,000–$12,500/month** back into margin within the first month. *(The exact dispute email for $7,084.00 to ApexFreight is already generated in the dashboard.)*
+The first month alone sees about **$10,000–$12,500/month** back in margin, just from resolving billing disputes and reducing repeat delays by 50% or more. The dispute email for **$7,084.00** to ApexFreight is already created in the dashboard.
 
 ---
 
 ## 2. Day 1 vs. Weeks 2 to 4 Plan
 
 ### What Works on Day 1 (Today)
-- **Live reconciliation dashboard** showing total dollars at risk, SLA breach rate, overcharges, and quarantined bad records.
-- **Side-by-side record lookup** so ops staff can click any issue and see the order, tracking timeline, and invoice together on one screen.
-- **Safe file loading** that skips repeated records, converts EUR and INR bills to USD, handles mixed dates, and parks unreadable rows in a quarantine list instead of dropping them.
-- **Ready-to-send emails** (ApexFreight dispute for **$7,084.00** and Enterprise customer update for **ORD-1029**) checked automatically against the database so every ID and dollar figure matches.
-- **Decision tracking** so ops can approve disputes, mark issues resolved, or escalate them with notes.
+- Real-time reconciliation reporting of total dollars at risk, SLA breach rate, overcharges, and quarantined bad records.
+- Side-by-side record lookup to enable ops staff to click on any issue and view the order, tracking history, and invoice on one screen.
+- Safe file loading which does not load duplicate records, converts EUR and INR bills to USD, supports mixed dates, and quarantines unreadable rows rather than dropping them.
+- Ready-to-send emails (ApexFreight dispute for **$7,084.00** and Enterprise customer update for **ORD-1029**) were automatically checked against the database to ensure that all IDs and dollar amounts were correct.
+- Decision tracking to allow ops to approve disputes, mark issues resolved, or escalate with notes.
 
 ### What Needs SwiftShip IT / ERP Access (Weeks 2 to 4)
 - **Week 2:** Connect live, scheduled ERP order exports (read-only) instead of manual CSV uploads.
-- **Week 3:** Connect real carrier webhook feeds and agree on a required order ID check so unknown shipments are rejected earlier.
-- **Week 4:** Automate daily morning alerts (Slack or email) for stalled shipments and open quarantine items, and wire the finance team's ERP credit-note workflow to the dispute log.
+- **Week 3:** Set up real carrier webhook feeds and agree on the need to check the order ID in order to reject unknown shipments earlier.
+- **Week 4:** Create automated alerts for stalled shipments and open quarantine items (Slack or email), and connect the finance team's ERP credit-note workflow to the dispute log.
 
 ---
 
 ## 3. Daily Operations Runbook
 
 ### A. If a Carrier Tracking Feed Goes Down
-1. **Confirm the gap:** Filter the dashboard by that carrier and check the **Stalled Shipments** count and latest update timestamp.
-2. **Do not auto-issue customer refunds yet** — a silent feed can look like a stuck truck.
-3. **Request a manual status sheet** from the carrier account manager for all open Enterprise orders first, then Standard orders.
-4. **Re-upload when the feed returns:** Loading duplicate updates is safe — our pipeline skips repeated event IDs automatically and sorts events by real delivery time.
-5. **Log the incident** in the dashboard notes so finance knows why a temporary spike appeared.
+1. Ensure the gap is confirmed: filter the dashboard by that carrier and look at the count of **Stalled Shipments** and the last update time.
+2. Avoid automatically refunding customers — a silent feed may appear to be a stuck truck.
+3. Ask the carrier account manager for a manual status sheet of all Enterprise orders, then Standard orders.
+4. Re-upload when the feed returns: re-uploading duplicate events is safe, as our pipeline will automatically skip any repeated event IDs and sort events by real delivery time.
+5. Record the incident in the dashboard notes to inform finance of the reason for the temporary increase.
 
 ### B. If Quarantined Records Pile Up (More Than 10 Open Items)
-1. Open the **Quarantine & Replay** tab in the dashboard.
-2. Sort by **Source System** (ERP, Tracking, or Billing) to spot whether one feed suddenly changed a column name or format.
-3. **If one or two rows have typos** (missing carrier code, bad date, negative amount): fix the field directly in the editor and click **Save & Replay into Pipeline**.
-4. **If many rows fail with the same reason** (for example, a new currency code or renamed column): pause that feed batch, contact the vendor/IT team to confirm the format change, and send the exact error message shown in the quarantine table.
-5. **Never delete quarantined rows** — every fixed record replays safely and re-updates the totals automatically.
+1. In the dashboard, click on the **Quarantine & Replay** tab.
+2. Look at **Source System** (ERP, Tracking, or Billing) to see if a column name or format in one feed suddenly changed.
+3. If there are typos in one or two rows (e.g. missing carrier code, bad date, negative amount): correct the field in the editor and click **Save & Replay into Pipeline**.
+4. If many rows fail for the same reason (such as a new currency code or a renamed column): pause that feed batch, contact the vendor/IT team to verify the format change, and send the exact error message listed in the quarantine table.
+5. Do not delete quarantined rows — every fixed record replays safely and updates the totals automatically.
 
 ---
 
@@ -72,9 +72,9 @@ Right now, SwiftShip's three systems do not check each other before money leaves
 | KPI | Today (Baseline) | 30-Day Target | How We Measure It |
 | :--- | ---: | ---: | :--- |
 | **Total Monthly $ at Risk** | $19,750.22 | Under $6,000 | Dashboard top KPI |
-| **Billing Overcharges Approved for Recovery** | $0 disputed | 100% of verified disputes sent (starting with $7,084.00 ApexFreight claim) | Audit log ("Approve Dispute") |
+| **Billing Overcharges Disputed** | $0 disputed | 100% of verified disputes sent (starting with $7,084.00 ApexFreight claim) | Audit log ("Approve Dispute") |
 | **SLA Breach Rate (Active Orders)** | 19.3% (11/57) | Under 8% | Dashboard top KPI |
 | **Stalled Shipments Over 48h** | 8 open | 2 or fewer open at any time | Daily ops morning check |
-| **Open Quarantined Records** | 9 open | 0 items older than 24 hours | Quarantine & Replay tab |
+| **Open Quarantined Records** | 9 open | 0 older than 24 hours | Quarantine & Replay tab |
 
-> **Note:** All baseline figures above come from the December 2026 reconciliation database using fixed rules ($2.00 billing tolerance, 48-hour stalled threshold, and fixed FX rates of `EUR = 1.08 USD`, `INR = 0.012 USD`). Adjusting any rule in `config.py` recalculates every table and email automatically.
+> **Note:** The above baseline figures are based on the December 2026 reconciliation database and fixed rules ($2.00 billing tolerance, 48-hour stalled threshold, and fixed FX rates `EUR = 1.08 USD`, `INR = 0.012 USD`). If you change any of the rules in `config.py`, all tables and emails are automatically recalculated.
