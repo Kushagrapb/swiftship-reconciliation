@@ -1,0 +1,538 @@
+[
+  {
+    "invoice_id": "INV-0001",
+    "order_id": "ORD-1001",
+    "carrier": "ApexFreight",
+    "invoice_date": "23 Dec 2026",
+    "amount": "₹49,590.83",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0002",
+    "order_id": "ORD-1002",
+    "carrier": "ApexFreight",
+    "invoice_date": "2026-12-23",
+    "amount": "$841.31",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0003",
+    "order_id": "ORD-1003",
+    "carrier": "RapidHaul",
+    "invoice_date": "26/12/2026",
+    "amount": "USD 973.78",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0004",
+    "order_id": "ORD-1004",
+    "carrier": "ApexFreight",
+    "invoice_date": "12-23-2026",
+    "amount": "842.42",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0005",
+    "order_id": "ORD-1005",
+    "carrier": "RapidHaul",
+    "invoice_date": "23 Dec 2026",
+    "amount": "€406.03",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0006",
+    "order_id": "ORD-1006",
+    "carrier": "MetroExpress",
+    "invoice_date": "2026-12-27",
+    "amount": "₹26,335.00",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0007",
+    "order_id": "ORD-1007",
+    "carrier": "RapidHaul",
+    "invoice_date": "27/12/2026",
+    "amount": "$231.34",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0008",
+    "order_id": "ORD-1008",
+    "carrier": "RapidHaul",
+    "invoice_date": "12-26-2026",
+    "amount": "USD 412.80",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0009",
+    "order_id": "ORD-1009",
+    "carrier": "ApexFreight",
+    "invoice_date": "27 Dec 2026",
+    "amount": "445.40",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0010",
+    "order_id": "ORD-1010",
+    "carrier": "RapidHaul",
+    "invoice_date": "2026-12-27",
+    "amount": "€328.76",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0011",
+    "order_id": "ORD-1011",
+    "carrier": "ApexFreight",
+    "invoice_date": "24/12/2026",
+    "amount": "₹29,910.00",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0012",
+    "order_id": "ORD-1012",
+    "carrier": "ApexFreight",
+    "invoice_date": "12-28-2026",
+    "amount": "$405.26",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0013",
+    "order_id": "ORD-1013",
+    "carrier": "ApexFreight",
+    "invoice_date": "23 Dec 2026",
+    "amount": "USD 233.60",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0014",
+    "order_id": "ORD-1014",
+    "carrier": "RapidHaul",
+    "invoice_date": "2026-12-24",
+    "amount": "413.59",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0015",
+    "order_id": "ORD-1015",
+    "carrier": "ApexFreight",
+    "invoice_date": "28/12/2026",
+    "amount": "€429.70",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0016",
+    "order_id": "ORD-1016",
+    "carrier": "ApexFreight",
+    "invoice_date": "12-23-2026",
+    "amount": "₹25,578.33",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0017",
+    "order_id": "ORD-1017",
+    "carrier": "BlueLine",
+    "invoice_date": "24 Dec 2026",
+    "amount": "$199.21",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0018",
+    "order_id": "ORD-1018",
+    "carrier": "ApexFreight",
+    "invoice_date": "2026-12-26",
+    "amount": "USD 279.13",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0019",
+    "order_id": "ORD-1019",
+    "carrier": "BlueLine",
+    "invoice_date": "28/12/2026",
+    "amount": "321.89",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0020",
+    "order_id": "ORD-1020",
+    "carrier": "ApexFreight",
+    "invoice_date": "12-23-2026",
+    "amount": "€346.16",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0021",
+    "order_id": "ORD-1021",
+    "carrier": "ApexFreight",
+    "invoice_date": "25 Dec 2026",
+    "amount": "₹26,565.83",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0022",
+    "order_id": "ORD-1022",
+    "carrier": "MetroExpress",
+    "invoice_date": "2026-12-27",
+    "amount": "$229.89",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0023",
+    "order_id": "ORD-1023",
+    "carrier": "MetroExpress",
+    "invoice_date": "27/12/2026",
+    "amount": "USD 265.57",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0024",
+    "order_id": "ORD-1024",
+    "carrier": "ApexFreight",
+    "invoice_date": "12-28-2026",
+    "amount": "195.04",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0025",
+    "order_id": "ORD-1025",
+    "carrier": "MetroExpress",
+    "invoice_date": "24 Dec 2026",
+    "amount": "€428.22",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0026",
+    "order_id": "ORD-1026",
+    "carrier": "BlueLine",
+    "invoice_date": "2026-12-27",
+    "amount": "₹21,519.17",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0027",
+    "order_id": "ORD-1027",
+    "carrier": "ApexFreight",
+    "invoice_date": "28/12/2026",
+    "amount": "$201.76",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0028",
+    "order_id": "ORD-1028",
+    "carrier": "MetroExpress",
+    "invoice_date": "12-24-2026",
+    "amount": "USD 227.32",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0029",
+    "order_id": "ORD-1029",
+    "carrier": "ApexFreight",
+    "invoice_date": "21 Dec 2026",
+    "amount": "537.29",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0030",
+    "order_id": "ORD-1030",
+    "carrier": "ApexFreight",
+    "invoice_date": "2026-12-23",
+    "amount": "€798.38",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0031",
+    "order_id": "ORD-1031",
+    "carrier": "BlueLine",
+    "invoice_date": "22/12/2026",
+    "amount": "₹44,585.83",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0032",
+    "order_id": "ORD-1032",
+    "carrier": "BlueLine",
+    "invoice_date": "12-22-2026",
+    "amount": "$992.49",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0033",
+    "order_id": "ORD-1033",
+    "carrier": "BlueLine",
+    "invoice_date": "21 Dec 2026",
+    "amount": "USD 380.08",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0034",
+    "order_id": "ORD-1034",
+    "carrier": "RapidHaul",
+    "invoice_date": "2026-12-24",
+    "amount": "279.66",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0035",
+    "order_id": "ORD-1035",
+    "carrier": "RapidHaul",
+    "invoice_date": "23/12/2026",
+    "amount": "€393.50",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0036",
+    "order_id": "ORD-1036",
+    "carrier": "ApexFreight",
+    "invoice_date": "12-21-2026",
+    "amount": "₹34,333.33",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0037",
+    "order_id": "ORD-1037",
+    "carrier": "ApexFreight",
+    "invoice_date": "26 Dec 2026",
+    "amount": "$837.77",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0038",
+    "order_id": "ORD-1038",
+    "carrier": "BlueLine",
+    "invoice_date": "2026-12-25",
+    "amount": "USD 478.85",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0039",
+    "order_id": "ORD-1039",
+    "carrier": "RapidHaul",
+    "invoice_date": "25/12/2026",
+    "amount": "200.99",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0040",
+    "order_id": "ORD-1040",
+    "carrier": "BlueLine",
+    "invoice_date": "01-02-2027",
+    "amount": "€818.04",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0041",
+    "order_id": "ORD-1041",
+    "carrier": "BlueLine",
+    "invoice_date": "02 Jan 2027",
+    "amount": "₹88,436.67",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0042",
+    "order_id": "ORD-1042",
+    "carrier": "RapidHaul",
+    "invoice_date": "2027-01-02",
+    "amount": "$271.16",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0043",
+    "order_id": "ORD-1043",
+    "carrier": "RapidHaul",
+    "invoice_date": "02/01/2027",
+    "amount": "USD 382.69",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0044",
+    "order_id": "ORD-1044",
+    "carrier": "BlueLine",
+    "invoice_date": "01-02-2027",
+    "amount": "280.56",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0045",
+    "order_id": "ORD-1045",
+    "carrier": "ApexFreight",
+    "invoice_date": "27 Dec 2026",
+    "amount": "€1,777.78",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0046",
+    "order_id": "ORD-1046",
+    "carrier": "ApexFreight",
+    "invoice_date": "2026-12-27",
+    "amount": "₹119,166.67",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0047",
+    "order_id": "ORD-1047",
+    "carrier": "ApexFreight",
+    "invoice_date": "27/12/2026",
+    "amount": "$1,365.53",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0048",
+    "order_id": "ORD-1048",
+    "carrier": "ApexFreight",
+    "invoice_date": "12-27-2026",
+    "amount": "USD 1232.90",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0049",
+    "order_id": "ORD-1049",
+    "carrier": "ApexFreight",
+    "invoice_date": "27 Dec 2026",
+    "amount": "1184.57",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0050",
+    "order_id": "ORD-1050",
+    "carrier": "BlueLine",
+    "invoice_date": "2026-12-27",
+    "amount": "€795.58",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0051",
+    "order_id": "ORD-1051",
+    "carrier": "RapidHaul",
+    "invoice_date": "27/12/2026",
+    "amount": "₹62,390.83",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0052",
+    "order_id": "ORD-1052",
+    "carrier": "ApexFreight",
+    "invoice_date": "12-27-2026",
+    "amount": "$1,296.86",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0053",
+    "order_id": "ORD-1053",
+    "carrier": "ApexFreight",
+    "invoice_date": "26 Dec 2026",
+    "amount": "USD 703.49",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0054",
+    "order_id": "ORD-1053",
+    "carrier": "ApexFreight",
+    "invoice_date": "2026-12-27",
+    "amount": "€651.38",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0055",
+    "order_id": "ORD-1054",
+    "carrier": "ApexFreight",
+    "invoice_date": "2026-12-26",
+    "amount": "449.34",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0056",
+    "order_id": "ORD-1054",
+    "carrier": "ApexFreight",
+    "invoice_date": "27/12/2026",
+    "amount": "₹37,445.00",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0057",
+    "order_id": "ORD-1055",
+    "carrier": "BlueLine",
+    "invoice_date": "26/12/2026",
+    "amount": "€352.46",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0058",
+    "order_id": "ORD-1055",
+    "carrier": "BlueLine",
+    "invoice_date": "12-27-2026",
+    "amount": "$380.66",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0059",
+    "order_id": "ORD-1056",
+    "carrier": "ApexFreight",
+    "invoice_date": "12-25-2026",
+    "amount": "₹66,431.67",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0060",
+    "order_id": "ORD-1057",
+    "carrier": "RapidHaul",
+    "invoice_date": "25 Dec 2026",
+    "amount": "$205.18",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0061",
+    "order_id": "ORD-1059",
+    "carrier": "RapidHaul",
+    "invoice_date": "26/12/2026",
+    "amount": "429.58",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0062",
+    "order_id": "ORD-1060",
+    "carrier": "BlueLine",
+    "invoice_date": "12-27-2026",
+    "amount": "€264.90",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0063",
+    "order_id": "ORD-9950",
+    "carrier": "ApexFreight",
+    "invoice_date": "2026-12-22",
+    "amount": "$640.00",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0064",
+    "order_id": "ORD-9951",
+    "carrier": "BlueLine",
+    "invoice_date": "23/12/2026",
+    "amount": "€380.00",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0065",
+    "order_id": "ORD-1010",
+    "carrier": "ApexFreight",
+    "invoice_date": "2026-12-20",
+    "amount": "-150.00",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0066",
+    "order_id": "ORD-1011",
+    "carrier": "BlueLine",
+    "invoice_date": "2026-12-21",
+    "amount": "",
+    "invoice_type": "CarrierCharge"
+  },
+  {
+    "invoice_id": "INV-0067",
+    "order_id": "ORD-1012",
+    "carrier": "MetroExpress",
+    "invoice_date": "2026-12-21",
+    "amount": "XYZ 500.00",
+    "invoice_type": "CarrierCharge"
+  }
+]

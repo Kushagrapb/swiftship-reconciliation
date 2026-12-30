@@ -1,0 +1,68 @@
+order_id,customer_name,customer_tier,carrier,order_date,promised_date,order_value_usd,contracted_rate_usd,status
+ORD-1001,NorthStar Mfg,Enterprise,ApexFreight,16/12/2026,12-22-2026,6200.23,595.09,Delivered
+ORD-1002,NorthStar Mfg,Enterprise,ApexFreight,12-16-2026,22 Dec 2026,5861.29,841.31,Delivered
+ORD-1003,Helios Retail,Enterprise,RapidHaul,20 Dec 2026,2026-12-25,4051.99,973.78,Delivered
+ORD-1004,Vanguard Pharma,Enterprise,ApexFreight,2026-12-17,22/12/2026,10779.95,842.42,Delivered
+ORD-1005,Riverbend Foods,Standard,RapidHaul,18/12/2026,12-22-2026,2508.15,438.51,Delivered
+ORD-1006,Harbor Tools,Standard,MetroExpress,12-21-2026,26 Dec 2026,1888.33,316.02,Delivered
+ORD-1007,Loomis Apparel,Standard,RapidHaul,21 Dec 2026,2026-12-26,2483.74,231.34,Delivered
+ORD-1008,Harbor Tools,Standard,RapidHaul,2026-12-20,25/12/2026,3091.41,412.80,Delivered
+ORD-1009,Riverbend Foods,Standard,ApexFreight,21/12/2026,12-26-2026,2198.00,445.40,Delivered
+ORD-1010,Riverbend Foods,Standard,RapidHaul,12-20-2026,26 Dec 2026,2013.93,355.06,Delivered
+ORD-1011,Loomis Apparel,Standard,ApexFreight,18 Dec 2026,2026-12-23,2669.25,358.92,Delivered
+ORD-1012,Loomis Apparel,Standard,ApexFreight,2026-12-22,27/12/2026,3200.45,405.26,Delivered
+ORD-1013,Loomis Apparel,Standard,ApexFreight,17/12/2026,12-22-2026,2201.52,233.60,Delivered
+ORD-1014,Riverbend Foods,Standard,RapidHaul,12-18-2026,23 Dec 2026,2302.39,413.59,Delivered
+ORD-1015,Harbor Tools,Standard,ApexFreight,21 Dec 2026,2026-12-27,3182.82,464.08,Delivered
+ORD-1016,Harbor Tools,Standard,ApexFreight,2026-12-17,22/12/2026,3168.33,306.94,Delivered
+ORD-1017,Summit Hardware,Standard,BlueLine,19/12/2026,12-23-2026,1544.55,199.21,Delivered
+ORD-1018,Harbor Tools,Standard,ApexFreight,12-19-2026,25 Dec 2026,981.67,279.13,Delivered
+ORD-1019,Summit Hardware,Standard,BlueLine,23 Dec 2026,2026-12-27,1531.79,321.89,Delivered
+ORD-1020,Loomis Apparel,Standard,ApexFreight,2026-12-17,22/12/2026,2598.98,373.85,Delivered
+ORD-1021,Pinecrest Office,Standard,ApexFreight,18/12/2026,12-24-2026,1377.07,318.79,Delivered
+ORD-1022,Oakwood Supply,Standard,MetroExpress,12-21-2026,26 Dec 2026,3106.61,229.89,Delivered
+ORD-1023,Riverbend Foods,Standard,MetroExpress,22 Dec 2026,2026-12-26,2941.34,265.57,Delivered
+ORD-1024,Summit Hardware,Standard,ApexFreight,2026-12-21,27/12/2026,1715.37,195.04,Delivered
+ORD-1025,Loomis Apparel,Standard,MetroExpress,17/12/2026,12-23-2026,1949.82,462.48,Delivered
+ORD-1026,Summit Hardware,Standard,BlueLine,12-21-2026,26 Dec 2026,1722.56,258.23,Delivered
+ORD-1027,Pinecrest Office,Standard,ApexFreight,21 Dec 2026,2026-12-27,2854.85,201.76,Delivered
+ORD-1028,Oakwood Supply,Standard,MetroExpress,2026-12-17,23/12/2026,1860.77,227.32,Delivered
+ORD-1029,NorthStar Mfg,Enterprise,ApexFreight,16/12/2026,12-20-2026,11511.44,537.29,Delivered
+ORD-1030,Helios Retail,Enterprise,ApexFreight,12-18-2026,22 Dec 2026,5628.78,862.25,Delivered
+ORD-1031,NorthStar Mfg,Enterprise,BlueLine,17 Dec 2026,2026-12-21,6668.45,535.03,Delivered
+ORD-1032,Kestrel Medical,Enterprise,BlueLine,2026-12-17,21/12/2026,8364.72,992.49,Delivered
+ORD-1033,Harbor Tools,Standard,BlueLine,16/12/2026,12-20-2026,2673.37,380.08,Delivered
+ORD-1034,Harbor Tools,Standard,RapidHaul,12-19-2026,23 Dec 2026,2815.07,279.66,Delivered
+ORD-1035,Pinecrest Office,Standard,RapidHaul,18 Dec 2026,2026-12-22,1478.33,424.98,Delivered
+ORD-1036,Riverbend Foods,Standard,ApexFreight,2026-12-16,20/12/2026,1080.49,412.00,Delivered
+ORD-1037,Helios Retail,Enterprise,ApexFreight,20/12/2026,12-25-2026,4306.06,837.77,Active
+ORD-1038,Crescent Auto,Enterprise,BlueLine,12-19-2026,24 Dec 2026,5520.63,478.85,Active
+ORD-1039,Loomis Apparel,Standard,RapidHaul,19 Dec 2026,2026-12-24,1846.98,200.99,Active
+ORD-1040,Helios Retail,Enterprise,BlueLine,2026-12-24,01/01/2027,8056.98,883.48,Active
+ORD-1041,Kestrel Medical,Enterprise,BlueLine,24/12/2026,01-01-2027,7363.57,1061.24,Active
+ORD-1042,Summit Hardware,Standard,RapidHaul,12-24-2026,01 Jan 2027,3067.69,271.16,Active
+ORD-1043,Pinecrest Office,Standard,RapidHaul,24 Dec 2026,2027-01-01,2048.64,382.69,Active
+ORD-1044,Riverbend Foods,Standard,BlueLine,2026-12-24,01/01/2027,2545.65,280.56,Active
+ORD-1045,Kestrel Medical,Enterprise,ApexFreight,21/12/2026,12-26-2026,4195.40,680.00,Delivered
+ORD-1046,Vanguard Pharma,Enterprise,ApexFreight,12-21-2026,26 Dec 2026,7955.02,540.00,Delivered
+ORD-1047,Crescent Auto,Enterprise,ApexFreight,21 Dec 2026,2026-12-26,7716.40,812.31,Delivered
+ORD-1048,Summit Hardware,Standard,ApexFreight,2026-12-21,26/12/2026,1724.97,406.58,Delivered
+ORD-1049,Pinecrest Office,Standard,ApexFreight,21/12/2026,12-26-2026,2070.18,405.53,Delivered
+ORD-1050,Riverbend Foods,Standard,BlueLine,12-21-2026,26 Dec 2026,2043.67,394.06,Delivered
+ORD-1051,Harbor Tools,Standard,RapidHaul,21 Dec 2026,2026-12-26,1895.89,225.84,Delivered
+ORD-1052,Oakwood Supply,Standard,ApexFreight,2026-12-21,26/12/2026,1992.37,451.45,Delivered
+ORD-1053,Helios Retail,Enterprise,ApexFreight,21/12/2026,12-25-2026,6388.90,703.49,Delivered
+ORD-1054,Summit Hardware,Standard,ApexFreight,12-21-2026,25 Dec 2026,2979.66,449.34,Delivered
+ORD-1055,Oakwood Supply,Standard,BlueLine,21 Dec 2026,2026-12-25,1911.03,380.66,Delivered
+ORD-1056,Kestrel Medical,Enterprise,ApexFreight,2026-12-19,24/12/2026,11845.78,797.18,Cancelled
+ORD-1057,Summit Hardware,Standard,RapidHaul,19/12/2026,12-24-2026,2623.80,205.18,Cancelled
+ORD-1058,Kestrel Medical,Enterprise,BlueLine,12-20-2026,25 Dec 2026,4402.28,696.42,Cancelled
+ORD-1059,Riverbend Foods,Standard,RapidHaul,21 Dec 2026,2026-12-25,2855.23,429.58,Delivered
+ORD-1060,Loomis Apparel,Standard,BlueLine,2026-12-22,26/12/2026,3499.76,284.99,Delivered
+ORD-1001,NorthStar Mfg,Enterprise,ApexFreight,16/12/2026,12-22-2026,6200.23,595.09,Delivered
+ORD-1011,Loomis Apparel,Standard,ApexFreight,18 Dec 2026,2026-12-23,2669.25,358.92,Delivered
+ORD-1026,Summit Hardware,Standard,BlueLine,12-21-2026,26 Dec 2026,1722.56,258.23,Delivered
+ORD-1045,Kestrel Medical,Enterprise,ApexFreight,21/12/2026,12-26-2026,4195.40,680.00,Delivered
+,Mystery Corp,Standard,RapidHaul,2026-12-10,2026-12-15,1200.00,210.00,Active
+ORD-BAD-DATE,Oakwood Supply,Standard,BlueLine,2026-12-12,TBD-next-week,1500.00,250.00,Active
+ORD-NO-CARRIER,Harbor Tools,Enterprise,,2026-12-14,2026-12-20,4200.00,510.00,Active
